@@ -2,8 +2,11 @@
 
 ## Project Understanding  
 
-1. What is the primary goal of the **Connecting Dots** project?  
+1. What is the primary goal of this platform? 
+A:Research, discovery
 2. Who are the intended users of this project?  
+A: (Researchers, journalists,hobbyists) - whoever is curious
+3. What kin of 
 3. What real-world problem does this project aim to solve?  
 
 ## User Experience & Design  
