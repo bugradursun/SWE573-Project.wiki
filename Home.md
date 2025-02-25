@@ -4,6 +4,6 @@
 
 ## Wiki Data
 
-- [Wikidata](Wikidata Page)
-- [Questions](Questions Page)
-- [Design](Design Page)
+- [Wikidata](Wikidata_Page)
+- [Questions](Questions_Page)
+- [Design](Design_Page)
