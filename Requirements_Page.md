@@ -1,6 +1,6 @@
-Functional Requirements
+## Functional Requirements
 
-Data Acquisition and Contribution
+## Data Acquisition and Contribution
 
 FR1: The system shall allow users to search for research topics from Wikidata.
 
@@ -12,7 +12,7 @@ FR4: The system shall fetch real-time data from Wikidata using SPARQL queries.
 
 FR5: The system shall store contributed topics in a local database for faster retrieval.
 
-Graph Representation and Visualization
+## Graph Representation and Visualization
 
 FR6: The system shall represent research topics and their relationships in a graphical format.
 
@@ -32,13 +32,13 @@ FR12: The system shall restrict editing and adding topics to authenticated users
 
 FR13: The system shall allow users to save and manage their personalized graph views.
 
-Export and Sharing
+## Export and Sharing
 
 FR14: The system shall allow users to export graph representations as images or JSON files.
 
 FR15: The system shall provide an option to share graph links with other users.
 
-Nonfunctional Requirements
+## Nonfunctional Requirements
 
 Performance and Scalability
 
