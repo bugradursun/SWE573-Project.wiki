@@ -2,7 +2,7 @@
 
 ## Data Acquisition and Contribution
 
-FR1: The system shall allow users to search for research topics from Wikidata.
+FR1: The system shall allow users to search for research topics that has been contributed in our application that are from Wikidata.
 
 FR2: The system shall provide an interface for users to add new research topics to Wikidata.
 
@@ -12,11 +12,12 @@ FR4: The system shall fetch real-time data from Wikidata using SPARQL queries.
 
 FR5: The system shall store contributed topics in a local database for faster retrieval.
 
+
 ## Graph Representation and Visualization
 
 FR6: The system shall represent research topics and their relationships in a graphical format.
 
-FR7: The system shall allow users to interact with the graph, including zooming, panning, and selecting nodes.
+FR7: The system shall allow users to interact with the graph, including zooming, panning, and selecting nodes. Also more information will be shown when zoomed in.
 
 FR8: The system shall color-code nodes based on topic categories.
 
