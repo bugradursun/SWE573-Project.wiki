@@ -30,7 +30,7 @@ The project aims to create a collaborative platform where users can engage in re
 - Admins shall have all the privileges of regular users, plus the ability to manage and moderate content.
 - Admins shall be able to remove any irrelevant, inappropriate, or incorrect content.
 
-#Collobration Spaces
+# Collobration Spaces
 
 - Users shall be able to create spaces by providing a title, description, and tags.
 - Users shall be able to join spaces as collaborators.
@@ -43,7 +43,7 @@ The project aims to create a collaborative platform where users can engage in re
 - Users shall be able to view recent activities within a space, such as new discussions and members.
 
 
-#Graph Presentation
+# Graph Presentation
 
 - The system shall visualize spaces as graphs, showing relationships between nodes.
 - Users shall be able to add new nodes connected to existing ones.
@@ -53,7 +53,7 @@ The project aims to create a collaborative platform where users can engage in re
 - Users shall be able to manage connections between nodes.
 
 
-#Search
+# Search
 
 - Users shall be able to search for spaces by title and tags.
 - Users shall be able to search for other users by username.
@@ -61,11 +61,11 @@ The project aims to create a collaborative platform where users can engage in re
 - Users shall be able to navigate to spaces from search results.
 
 
-#Browsing
+# Browsing
 - Users shall be able to browse newly created spaces.
 - Users shall be able to browse trending spaces.
 
-#User Profile
+# User Profile
 - The system shall protect users' real names and sensitive information.
 - User profiles shall display relevant details such as username, age, and profession.
 - The system shall list a user’s created and joined spaces.
