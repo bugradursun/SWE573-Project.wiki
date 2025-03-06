@@ -1,83 +1,105 @@
+## Purpose
+
+The purpose of this document is to provide a comprehensive description of [Your Project Name]. It outlines the system's purpose, scope, features, and constraints while addressing key functional and non-functional requirements. This document serves as a reference for both stakeholders and developers, ensuring a clear understanding of the system's objectives and expected behavior.
+
+## Scope
+
+The project aims to create a collaborative platform where users can engage in research, discussions, and knowledge sharing. Users will be able to create and contribute to discussion spaces, interact with others, and visualize related topics through an intuitive graphical representation. The platform will facilitate seamless collaboration and knowledge discovery through structured discussions and data visualization.
+
+## Glossary
+
+- Regular User - A standard user who can create and participate in collaboration spaces.
+- Admin User - A privileged user who can manage spaces, discussions, and user-generated content.
+- Space - A collaborative environment where users can add nodes, create discussions, and interact.
+- Graph Visualization - A visual representation of nodes and edges showing relationships within a space.
+- Discussion - A threaded conversation within a space where users can post, reply, and v
+- Node - A graphical element representing a concept, idea, or piece of information.
+- Edge - A connection between two nodes, indicating relationships in the visualization.
+- Search - A functionality allowing users to find spaces and other users based on various criteria.
+- Wikidata - An external structured knowledge base integrated as a data source.
+
+
 ## Functional Requirements
 
-## Data Acquisition and Contribution
+# Authorization
 
-FR1: The system shall allow users to search for research topics that has been contributed in our application that are from Wikidata.
+- Users shall be able to register with a unique email, username, password, age, and profession.
+- Users must be at least 18 years old to register.
+- Users shall be able to log in using their registered email and password.
+- There shall be two user roles: admins and regular users.
+- Admins shall have all the privileges of regular users, plus the ability to manage and moderate content.
+- Admins shall be able to remove any irrelevant, inappropriate, or incorrect content.
 
-FR2: The system shall provide an interface for users to add new research topics to Wikidata.
+#Collobration Spaces
 
-FR3: The system shall allow users to modify and update existing research topics from Wikidata.
+- Users shall be able to create spaces by providing a title, description, and tags.
+- Users shall be able to join spaces as collaborators.
+- Users shall be able to participate in discussions within a joined space.
+- Users shall be able to upvote or downvote discussions.
+- Users shall be able to reply to discussions.
+- Spaces shall have titles, graphical visualizations, and discussions.
+- Spaces should have tags for better categorization and searchability.
+- Discussions shall be stored with version history.
+- Users shall be able to view recent activities within a space, such as new discussions and members.
 
-FR4: The system shall fetch real-time data from Wikidata using SPARQL queries.
 
-FR5: The system shall store contributed topics in a local database for faster retrieval.
+#Graph Presentation
+
+- The system shall visualize spaces as graphs, showing relationships between nodes.
+- Users shall be able to add new nodes connected to existing ones.
+- The system shall depict bidirectional connections as edges.
+- The system shall display relationship properties on edges.
+- Users shall be able to add, delete, or modify nodes.
+- Users shall be able to manage connections between nodes.
 
 
-## Graph Representation and Visualization
+#Search
 
-FR6: The system shall represent research topics and their relationships in a graphical format.
+- Users shall be able to search for spaces by title and tags.
+- Users shall be able to search for other users by username.
+- Users shall be able to navigate to user profiles from search results.
+- Users shall be able to navigate to spaces from search results.
 
-FR7: The system shall allow users to interact with the graph, including zooming, panning, and selecting nodes. Also more information will be shown when zoomed in.
 
-FR8: The system shall color-code nodes based on topic categories.
+#Browsing
+- Users shall be able to browse newly created spaces.
+- Users shall be able to browse trending spaces.
 
-FR9: The system shall provide tooltips displaying metadata about each topic when hovered over.
+#User Profile
+- The system shall protect users' real names and sensitive information.
+- User profiles shall display relevant details such as username, age, and profession.
+- The system shall list a user’s created and joined spaces.
+- Users shall be able to view other users’ profiles.
+- Users shall be able to edit their profile information.
 
-FR10: The system shall allow filtering and searching for specific research topics in the graph.
+## Non-Functional Requirements
 
-User Authentication and Authorization
+# Performance
 
-FR11: The system shall support user authentication via OAuth for Wikidata integration.
+- The system shall have a responseive UI.
+- The system shall ensure a smooth and user-friendly interface
 
-FR12: The system shall restrict editing and adding topics to authenticated users.
+# Reliability
 
-FR13: The system shall allow users to save and manage their personalized graph views.
+- The system shall maintain a 99.9% uptime.
 
-## Export and Sharing
+# Security
 
-FR14: The system shall allow users to export graph representations as images or JSON files.
+- All sensitive user data shall be encrypted before storage.
+- The system shall use HTTPS for secure communication.
 
-FR15: The system shall provide an option to share graph links with other users.
+# Accessibility
 
-## Nonfunctional Requirements
+- The default language of the system shall be English.
+- The system should support multiple languages for localization.
 
-Performance and Scalability
+# Architecture
 
-NFR1: The system shall support real-time updates with a response time of less than 3 seconds.
+- The system shall integrate with Wikidata as an external data source.
+- The backend shall be implemented using Django or Spring Boot
+- The system shall utilize a relational database to store user data, spaces and discussion
 
-NFR2: The system shall be able to handle at least 100 concurrent users.
+# Integration
 
-NFR3: The system shall efficiently render graphs with up to 10,000 nodes.
-
-Usability and Accessibility
-
-NFR4: The system shall have a user-friendly interface with an intuitive drag-and-drop graph layout.
-
-NFR5: The system shall be accessible to users with disabilities, following WCAG 2.1 guidelines.
-
-NFR6: The system shall support multiple languages for international users.
-
-Security and Compliance
-
-NFR7: The system shall use HTTPS for secure communication.
-
-NFR8: The system shall comply with GDPR and data privacy regulations.
-
-NFR9: The system shall implement role-based access control (RBAC) for different user permissions.
-
-Maintainability and Extensibility
-
-NFR10: The system shall be designed with a modular architecture to allow future extensions.
-
-NFR11: The system shall have comprehensive API documentation for developers.
-
-NFR12: The system shall allow integration with third-party graph libraries.
-
-Reliability and Availability
-
-NFR13: The system shall have an uptime of 99.9%.
-
-NFR14: The system shall automatically recover from failures within 5 minutes.
-
-NFR15: The system shall have a backup mechanism to prevent data loss.
+- The system shall integrate with Wikidata as an external data source.
 
