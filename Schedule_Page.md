@@ -4,6 +4,8 @@ Frontend : React
 DB: Spring
 Cache: Redis (If needed)
 
+# Schedule
+
 30.03.2025
 -Complete register login endpoints 
 -Complete creating boards and making a contribution parts UI
