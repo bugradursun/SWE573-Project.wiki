@@ -7,6 +7,7 @@
 - [Requirements Specification Document](Requirements_Page)
 - [Mockups](Design_Page)
 - [Diagrams](Diagram_Page)
+- [Schedule](Schedule_Page)
 
 ## Research
 - [Wikidata](Wikidata_Page)
