@@ -11,7 +11,7 @@ Cache: Redis (If needed)
 -Complete creating boards and making a contribution parts UI
 -Complete unit tests for these tasks
 
-07.04.2025
+11.04.2025
 -Complete creating board,making contribution part
 -Complete feed(home) page UI and also backend part
 -Decide and finish how would feed elements will be shown to different users?
