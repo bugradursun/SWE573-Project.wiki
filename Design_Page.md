@@ -1,22 +1,20 @@
 ## Register Page
 
-![image](https://github.com/user-attachments/assets/1019ef75-6672-48e9-937f-7684f63c0147)
+![image](https://github.com/user-attachments/assets/ce9c3dee-435d-479a-a5b1-18572b02dbdc)
 
 ## Login Page
 
-![image](https://github.com/user-attachments/assets/3b5de75d-a5c4-4d2e-b62c-0b7933b4ce84)
+![image](https://github.com/user-attachments/assets/065a1216-4e12-40c9-9143-5c40c6290cf5)
 
-## Discover Page
-![image](https://github.com/user-attachments/assets/1e229f79-2e0d-47fb-8297-e7b8e0b57140)
+## Home Page
+![image](https://github.com/user-attachments/assets/ea1be73d-a28b-4e11-af67-62dcadc46180)
 
 ## Create New Space
 
-![image](https://github.com/user-attachments/assets/b1894ffd-c989-4aa4-9e5d-761a8efa7407)
-
+![image](https://github.com/user-attachments/assets/4a657a5a-e9bc-4907-a4e8-a480d7830276)
 
 ## My Profile Page
-![image](https://github.com/user-attachments/assets/fc147b2e-4b63-4580-853c-b5fab6a086c5)
-
+![image](https://github.com/user-attachments/assets/34f3e8e2-3772-44b1-9fc6-d37a1cfd4302)
 
 
 
