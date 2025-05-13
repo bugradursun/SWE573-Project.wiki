@@ -9,11 +9,9 @@ The project aims to create a collaborative platform where users can engage in re
 ## Glossary
 
 - Regular User - A standard user who can create and participate in collaboration spaces.
-- Admin User - A privileged user who can manage spaces, discussions, and user-generated content.
-- Space - A collaborative environment where users can add nodes, create discussions, and interact.
+- Board- A collaborative environment where users can add nodes, create discussions, and interact.
 - Graph Visualization - A visual representation of nodes and edges showing relationships within a space.
-- Discussion - A threaded conversation within a space where users can post, reply, and v
-- Node - A graphical element representing a concept, idea, or piece of information.
+- Contribution - A graphical element representing a concept, idea, or piece of information.
 - Edge - A connection between two nodes, indicating relationships in the visualization.
 - Search - A functionality allowing users to find spaces and other users based on various criteria.
 - Wikidata - An external structured knowledge base integrated as a data source.
