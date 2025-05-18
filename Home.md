@@ -8,6 +8,7 @@
 - [Mockups](Design_Page)
 - [Diagrams](Diagram_Page)
 - [Schedule](Schedule_Page)
+- [Deliverables](Deliverables_Page)
 
 ## Research
 - [Wikidata](Wikidata_Page)
